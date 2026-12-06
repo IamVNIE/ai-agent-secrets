@@ -17,6 +17,8 @@ so secrets never reach the terminal — or the LLM reading it.
 npm install -g ai-agent-secrets   # requires Node >= 22.13; installs the `agentshield` command
 ```
 
+Package page: [ai-agent-secrets on npm](https://www.npmjs.com/package/ai-agent-secrets).
+
 ## Quick start
 
 ```sh
